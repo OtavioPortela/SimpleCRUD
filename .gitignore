@@ -1,0 +1,29 @@
+# Python
+*.pyc
+__pycache__/
+.Python
+venv/
+env/
+.env
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+media/
+
+# Static files
+static/
+
+# IDE specific files
+.idea/
+.vscode/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Django REST Framework specific (if applicable)
+# Any generated files from DRF extensions or specific configurations
+# For example, if using a specific library that generates files:
+# drf_specific_cache/
